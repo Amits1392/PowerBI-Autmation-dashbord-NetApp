@@ -1,0 +1,57 @@
+-[ RECORD 1 ]-----+---------------------------
+collection_time   | 2026-06-02 06:46:42.096358
+cluster_name      | Cluster1
+cluster_ip        | 192.168.0.101
+environment       | ONPREM
+disk_count        | 34
+physical_tb       | 0.944
+usable_tb         | 0
+available_tb      | 0
+used_tb           | 0
+object_storage_tb | 0
+volume_count      | 7
+cifs_share_count  | 8
+ru_count          | 0.944
+-[ RECORD 2 ]-----+---------------------------
+collection_time   | 2026-06-02 06:46:42.096358
+cluster_name      | Cluster2
+cluster_ip        | 192.168.0.102
+environment       | CVO
+disk_count        | 34
+physical_tb       | 0.944
+usable_tb         | 0
+available_tb      | 0
+used_tb           | 0
+object_storage_tb | 0
+volume_count      | 5
+cifs_share_count  | 1
+ru_count          | 0.944
+-[ RECORD 3 ]-----+---------------------------
+collection_time   | 2026-06-02 06:58:33.011279
+cluster_name      | Cluster1
+cluster_ip        | 192.168.0.101
+environment       | ONPREM
+disk_count        | 34
+physical_tb       | 0.944
+usable_tb         | 1
+available_tb      | 1
+used_tb           | 0
+object_storage_tb | 0
+volume_count      | 7
+cifs_share_count  | 8
+ru_count          | 0.944
+-[ RECORD 4 ]-----+---------------------------
+collection_time   | 2026-06-02 06:58:33.011279
+cluster_name      | Cluster2
+cluster_ip        | 192.168.0.102
+environment       | CVO
+disk_count        | 34
+physical_tb       | 0.944
+usable_tb         | 0
+available_tb      | 0
+used_tb           | 0
+object_storage_tb | 0
+volume_count      | 5
+cifs_share_count  | 1
+ru_count          | 0.944
+

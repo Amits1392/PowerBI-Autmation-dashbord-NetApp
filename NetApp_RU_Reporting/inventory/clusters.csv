@@ -1,0 +1,3 @@
+cluster,ip,type
+Cluster1,192.168.0.101,onprem
+Cluster2,192.168.0.102,cvo
